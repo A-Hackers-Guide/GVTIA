@@ -1,0 +1,117 @@
+PROPRIETARY VIEW-ONLY EDUCATIONAL LICENSE
+Copyright (c) 2026 Lexer Kindle
+All Rights Reserved.
+
+NOTICE TO ALL VISITORS, USERS, AND AUTOMATED SYSTEMS:
+THIS REPOSITORY AND ITS CONTENTS ARE PROPRIETARY INTELLECTUAL PROPERTY OWNED EXCLUSIVELY BY LEXER KINDLE/A-Hackers-guide. THIS IS NOT AN OPEN-SOURCE, FREE SOFTWARE, OR PUBLIC DOMAIN LICENSE. BY VIEWING, ACCESSING, LOADING, OR INTERACTING WITH THIS REPOSITORY IN ANY MANNER, YOU AGREE TO BE LEGALLY BOUND BY EVERY TERM AND CONDITION SET FORTH BELOW. IF YOU DO NOT AGREE, OR IF YOU ARE A RESTRICTED ENTITY AS DEFINED HEREIN, YOU MUST IMMEDIATELY CLOSE THIS PAGE AND CEASE ALL ACCESS.
+
+================================================================================
+SECTION 1: EXHAUSTIVE DEFINITIONS
+================================================================================
+
+1.1 "Copyright Holder" means Lexer Kindle, the sole and exclusive owner of all rights, title, and interest in and to the Software.
+
+1.2 "Software" means all source code, object code, bytecode, executable files, scripts, algorithms, data structures, architectures, logic flows, documentation, comments, README files, configuration files, assets, media, schemas, designs, and any partial snippets, excerpts, or representations thereof contained in this repository or any mirror, archive, or distribution, regardless of file format or medium.
+
+1.3 "Authorized Individual" means strictly and exclusively a single, living, natural human being who accesses the Software solely in an unpaid, private, personal, hobbyist, or self-educational capacity, acting entirely on their own behalf, and having zero direct or indirect affiliation with any Restricted Entity in connection with their access.
+
+1.4 "Restricted Entity" means any of the following, whether domestic, foreign, multinational, public, or private:
+    (a) Any corporation, C-corp, S-corp, limited liability company (LLC), limited partnership (LP), limited liability partnership (LLP), general partnership, sole proprietorship, cooperative, syndicate, trust, holding company, subsidiary, or parent company;
+    (b) Any commercial enterprise, startup, business venture, consultancy, agency, contractor firm, or freelance business entity, regardless of size, revenue, or profitability;
+    (c) Any non-profit organization, foundation, trade association, industry consortium, standards body, or open-source organization;
+    (d) Any government, state, municipality, regulatory authority, intelligence agency, law enforcement agency, or military organization;
+    (e) Any university, college, school, research institute, think tank, or academic laboratory;
+    (f) Any automated bot, web crawler, scraper, indexer, search engine, data aggregator, or artificial intelligence system;
+    (g) Any employee, intern, contractor, consultant, advisor, officer, director, board member, investor, shareholder, or agent of any entity listed in (a) through (f) above when accessing the Software during working hours, using entity-owned or entity-managed devices or networks, or for any purpose related to their duties, research, benchmarking, competitive analysis, or employment.
+
+1.5 "Commercial Purpose" means any activity intended for, directed toward, or resulting in financial gain, monetary compensation, cost savings, business advantage, product development, service delivery, internal tooling, employee training, market research, or organizational benefit.
+
+1.6 If you are a "Restricted Entity", or using this repository for "Commercial Purpose", you may NOT report any "Software" and you must move on and never come to my account's, the "Copyright Holders" repositories again in any capacity, or view the regarded software. 
+
+================================================================================
+SECTION 2: NARROW GRANT OF PERSONAL EDUCATIONAL VIEWING RIGHTS
+================================================================================
+
+2.1 Limited Viewing Permission: Subject to absolute and continuous compliance with all provisions of this License, the Copyright Holder grants solely to Authorized Individuals a strictly limited, non-exclusive, non-transferable, non-assignable, non-sublicensable, and immediately revocable personal permission to visually view and read the Software directly through a standard web browser on the official hosting platform solely for private, personal study and conceptual learning.
+
+2.2 No Grant of Functional Rights: The permission in Section 2.1 is strictly limited to human visual inspection. It grants zero right to possess, retain, execute, compile, interpret, run, integrate, or operationalize the Software in any environment, whether local, cloud-based, virtualized, or sandboxed.
+
+2.3 No Ownership or Implied License: Nothing in this License transfers any ownership, title, patent right, trademark right, trade secret right, or copyright interest to any party. No license or permission shall be inferred by estoppel, implication, course of dealing, industry custom, or platform functionality.
+
+================================================================================
+SECTION 3: ABSOLUTE PROHIBITION ON RESTRICTED ENTITIES
+================================================================================
+
+3.1 Total Access Ban: Restricted Entities are strictly, unconditionally, and permanently prohibited from viewing, reading, loading, querying, accessing, downloading, cloning, forking, caching, indexing, scraping, or interacting with the Software in any manner whatsoever.
+
+3.2 Anti-Circumvention of Entity Ban: No Authorized Individual may act as a proxy, intermediary, strawman, or conduit to access, summarize, transcribe, explain, or relay the Software or its contents to any Restricted Entity. Accessing the Software on a personal device with the intent to apply learned concepts, implementations, or logic to the work of a Restricted Entity constitutes a direct breach of this License.
+
+================================================================================
+SECTION 4: COMPREHENSIVE LIST OF PROHIBITED ACTS
+================================================================================
+
+All rights not expressly granted in Section 2.1 are fully reserved by the Copyright Holder. Without prior, explicit, signed written permission directly from the Copyright Holder, no person or entity may, directly or indirectly:
+
+4.1 Execution and Use: Run, execute, compile, build, interpret, load, link, install, deploy, host, or test the Software on any hardware, virtual machine, container, browser console, or server, including for private personal testing or local experimentation.
+
+4.2 Copying and Storage: Copy, duplicate, download, `git clone`, `git fetch`, `git pull`, fork, mirror, archive, save to disk, screenshot, print, or store any portion of the Software in any volatile or non-volatile medium, except for automatic, transient, in-memory rendering strictly required by a standard web browser to display the webpage to an Authorized Individual during an active viewing session.
+
+4.3 Modification and Derivatives: Modify, edit, patch, refactor, translate into another programming or natural language, port, adapt, obfusticate, deobfuscate, reverse-engineer, decompile, disassemble, or create any derivative work, wrapper, plugin, or extension based upon or inspired by the Software.
+
+4.4 Distribution and Publication: Distribute, redistribute, publish, republish, post, upload, transmit, stream, broadcast, share, transfer, sublicense, rent, lease, lend, sell, or otherwise expose the Software or any excerpt thereof to any third party, whether publicly or privately, for free or for compensation.
+
+4.5 Artificial Intelligence, Machine Learning, and Data Mining: Scrape, harvest, mine, extract, ingest, index, tokenize, embed, or utilize the Software, in whole or in part, for any purpose involving artificial intelligence, machine learning, neural networks, large language models (LLMs), code-generation assistants, or automated analytics, including dataset creation, pre-training, fine-tuning, reinforcement learning, retrieval-augmented generation (RAG), benchmarking, or model evaluation.
+
+4.6 Clean-Room and Structural Imitation Ban: Study the Software for the purpose of building a competing, equivalent, or functionally similar software product, library, tool, or service, or copy the specific structure, sequence, organization, naming conventions, or architectural patterns of the Software.
+
+4.7 Removal of Notices: Delete, alter, obscure, suppress, or bypass any copyright notice, ownership header, metadata, or text of this License.
+
+================================================================================
+SECTION 5: PLATFORM TERMS & ANTI-LOOPHOLE PROVISIONS
+================================================================================
+
+5.1 Supremacy Over Platform Defaults: To the maximum extent permitted by law, the restrictions in this License override any permissive default features, buttons, or interfaces provided by the hosting platform (including, without limitation, "Fork," "Download ZIP," "Code," or API endpoints). The technical availability of a button or API endpoint on a hosting website does not constitute permission from the Copyright Holder to use that feature.
+
+5.2 No Waiver by Public Visibility: Making the Software visible on a public webpage for Authorized Individuals to read does not place the Software into the public domain and does not constitute a waiver of any copyright, trade secret, or contractual right.
+
+5.3 Strict Construction: Any ambiguity in this License shall be construed strictly in favor of the Copyright Holder and against the party accessing the Software.
+
+================================================================================
+SECTION 6: AUTOMATIC TERMINATION AND REMEDIES
+================================================================================
+6.1 Immediate Termination Upon Breach: Any violation of any single clause of this License automatically, immediately, and retroactively terminates all permissions granted to you without notice or cure period. Upon termination, you must immediately purge and permanently destroy all transient or cached copies of the Software from all systems under your control.
+
+6.2 Unilateral Revocation: The Copyright Holder reserves the unrestricted right to revoke this License globally or as to any specific individual at any time, for any reason or no reason, without prior notice.
+
+6.3 Injunctive Relief and Damages: You acknowledge that any breach of this License will cause immediate, substantial, and irreparable harm to the Copyright Holder for which monetary damages alone would be an inadequate remedy. Accordingly, the Copyright Holder shall be entitled to seek immediate injunctive relief, specific performance, statutory damages, actual damages, disgorgement of profits, and recovery of all reasonable attorneys' fees and enforcement costs, without the necessity of posting a bond.
+
+================================================================================
+SECTION 7: DISCLAIMER OF WARRANTIES
+================================================================================
+THE SOFTWARE IS PROVIDED STRICTLY "AS IS," "WITH ALL FAULTS," AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE. THE COPYRIGHT HOLDER EXPRESSLY DISCLAIMS ALL WARRANTIES, INCLUDING, WITHOUT LIMITATION, ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, COMPLETENESS, SECURITY, RELIABILITY, AND NON-INFRINGEMENT. YOU ASSUME THE ENTIRE RISK ARISING OUT OF VIEWING OR ACCESSING THE SOFTWARE.
+
+================================================================================
+SECTION 8: ABSOLUTE LIMITATION OF LIABILITY
+================================================================================
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, PUNITIVE, OR OTHER DAMAGES OF ANY KIND (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF PROFITS, LOSS OF DATA, BUSINESS INTERRUPTION, SYSTEM FAILURE, OR SECURITY BREACHES) ARISING OUT OF OR IN ANY WAY CONNECTED WITH THE SOFTWARE OR THIS LICENSE, WHETHER BASED IN CONTRACT, TORT, STRICT LIABILITY, OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+================================================================================
+SECTION 9: GENERAL LEGAL PROVISIONS
+================================================================================
+9.1 Spirit of the Agreement & Common-Sense Interpretation: This License is governed by plain, common-sense meaning as well as strict legal construction. If an action feels like a technical workaround, grey-area exploit, or clever attempt to bypass the obvious intent of this License—namely, that private individuals may look and learn with their own eyes, nobody may take or use the work without written permission, and companies and organizations may not touch or view it—that action is strictly prohibited. You may not rely on pedantic wordplay, missing technical jargon, or unmentioned future technologies to justify violating the clear intent of the Copyright Holder.
+
+9.2 Ignorance Is Not a Defense: Accessing, viewing, or interacting with any file in this repository constitutes full legal notice and acceptance of this License. Claiming that you failed to read, click on, or notice this LICENSE file before viewing or copying the Software is not a valid excuse or defense.
+
+9.3 No Waiver by Delay or Inaction: Any delay, failure, or oversight by the Copyright Holder in enforcing any right, reporting a violation, or issuing a takedown notice does not waive the Copyright Holder's right to enforce that provision or any other provision at a later time.
+
+9.4 Personal Responsibility & Indemnification: You are solely responsible for your own actions and for ensuring that your viewing environment (including browser extensions, cloud sync tools, AI assistants, and network proxies) does not automatically copy, index, or transmit the Software in violation of this License. You agree to indemnify, defend, and hold harmless the Copyright Holder from any claims, losses, damages, or expenses arising out of your breach of these terms.
+
+9.5 No Support, Updates, or Obligations: The Copyright Holder has zero obligation to maintain, update, fix bugs in, answer questions about, or continue hosting the Software, and may delete or restrict the repository at any moment without warning.
+
+9.6 Survival of Restrictions: All prohibitions, ownership reservations, disclaimers, liability limitations, and enforcement rights under this License survive indefinitely, even after you close the webpage, delete cached files, or after this License is terminated or revoked.
+
+9.7 Entire Agreement: This License constitutes the complete and exclusive statement of the terms governing access to the Software and supersedes all prior or contemporaneous understandings. No modification, exception, or waiver of this License is valid unless expressly written and signed by the Copyright Holder.
+
+9.8 Severability: If any court of competent jurisdiction holds any provision or sub-clause of this License to be invalid, illegal, or unenforceable, that provision shall be enforced to the maximum extent permissible to effectuate the Copyright Holder's intent, and all remaining provisions shall remain in full force and effect.
+
+9.9 Governing Law: This License shall be governed by and construed in accordance with applicable federal and state copyright and contract laws, without giving effect to any choice-of-law or conflict-of-law rules.
